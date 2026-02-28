@@ -6,28 +6,6 @@ Submitted by: **Syeda Haque**
 
 How good of a plant parent are you? Test your botanical knowledge with this interactive flashcard application! This project is an evolution of Part 1, adding game-like logic, user input validation, and deck management features.
 
-## 🚀 Features
-
-* **Sequential Navigation**: Move through the deck of 10+ cards in order using back and forward arrows.
-* **Interactive Guessing**: Type your answer into the guess box to check your knowledge before flipping the card.
-* **Visual Feedback**: The input field highlights **green** for correct answers and **red** for incorrect ones.
-* **Streak Tracking**: Keeps track of your **Current Streak** and your **Longest Streak** during a single session.
-* **Shuffle Deck**: Randomize the order of the cards at any time with the click of a button.
-* **Mastery System**: Mark cards as "Mastered" to remove them from the current deck and focus on the ones you still need to learn.
-
-## 🛠️ Technologies Used
-
-* **React**: For UI and state management.
-* **Vite**: For a fast development environment.
-* **CSS3**: For custom styling, layout uplifting, and responsive card designs.
-
-## 📖 How to Use
-
-1. **Click** the card to see the question or answer.
-2. **Type** your guess in the box and hit "Submit Guess" to see if you are right.
-3. Use the **Arrows** to navigate.
-4. If you know a card perfectly, click **Mark as Mastered** to remove it from the rotation!
-
 Time spent: **4** hours spent in total
 
 ## Required Features
